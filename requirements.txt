@@ -1,0 +1,6 @@
+--pre
+rnet
+requests
+beautifulsoup4
+pycryptodome
+gallery-dl
